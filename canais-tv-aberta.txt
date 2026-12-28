@@ -1,0 +1,19 @@
+Canais confirmados como TV aberta terrestre
+Classificação baseada em fontes oficiais/institucionais; não autentica a origem ou autorização do stream IPTV.
+A M3U contém somente os canais abaixo, extraídos dos 135 streams testados tecnicamente.
+
+ISTV (Brazil) (720p) [Not 24/7]
+Rede TV! SD (720p)
+Rede Vida (720p)
+SBT Nacional (1080p)
+TV Aldeia (720p)
+TV Cancao Nova (720p)
+TV Evangelizar (720p)
+TV Globo Brasilia (1080p)
+TV Parana Turismo (720p) [Not 24/7]
+TV Senado (Brazil) (720p)
+TV UFOP (1080p)
+TVE Bahia (1080p)
+Xsports (576i)
+Rede Brasil
+TV Cultura
