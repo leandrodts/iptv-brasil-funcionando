@@ -2,6 +2,8 @@
 
 Playlist M3U: [`canais-brasil.m3u`](./canais-brasil.m3u)
 
+Lista dos canais: [`canais-funcionando.txt`](./canais-funcionando.txt) · [`canais-funcionando.csv`](./canais-funcionando.csv)
+
 ## Uso no VLC
 
 1. Copie o link **Raw** do arquivo `canais-brasil.m3u` no GitHub.
